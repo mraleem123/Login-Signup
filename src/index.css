@@ -1,0 +1,58 @@
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap");
+@import "tailwindcss";
+
+:root {
+  --bg-ink: #0d1b2a;
+  --bg-ocean: #16324f;
+  --accent-sun: #ff8a5b;
+  --accent-cyan: #3dd6d0;
+  --paper: #f7fbff;
+}
+
+body {
+  margin: 0;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  background: radial-gradient(circle at 10% 10%, #264f7a 0%, var(--bg-ink) 45%, #081321 100%);
+  color: #0f172a;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.font-display {
+  font-family: "Space Grotesk", sans-serif;
+}
+
+.fade-up {
+  animation: fadeUp 800ms ease-out both;
+}
+
+.fade-up-delay {
+  animation: fadeUp 950ms ease-out 120ms both;
+}
+
+.float-slow {
+  animation: floatSlow 8s ease-in-out infinite;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes floatSlow {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-12px);
+  }
+}
